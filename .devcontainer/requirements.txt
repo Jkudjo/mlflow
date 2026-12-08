@@ -102,7 +102,7 @@ exceptiongroup==1.0.4
     # via pytest
 executing==1.2.0
     # via stack-data
-filelock==3.8.0
+filelock==4.3.0
     # via
     #   huggingface-hub
     #   transformers
