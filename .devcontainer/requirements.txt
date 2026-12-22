@@ -91,7 +91,7 @@ distlib==0.3.6
     # via virtualenv
 docker==6.0.1
     # via -r core-requirements.txt
-docutils==0.16
+docutils==0.23.1
     # via
     #   rstcheck-core
     #   sphinx
